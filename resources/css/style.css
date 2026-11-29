@@ -1,0 +1,55 @@
+/* Background settings */
+body {
+  background-color: black;
+  text-align: center;
+}
+
+/* Heading 1 settings */
+h1 {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: normal;
+  font-size: 50px;
+  color: white;
+  text-align: center;
+}
+
+/* Heading 2 settings */
+h2 {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: 300;
+  font-size: 42px;
+  color: white;
+  text-align: center;
+}
+
+/* Heading 3 (subtitle) settings */
+h3 {
+  font-family: Verdana, Arial, sans-serif;
+  font-weight: 300;
+  font-size: 21px;
+  color: gray;
+  text-align: center;
+}
+
+
+/* ~~~~~ Link settings ~~~~~ */
+
+/* unvisited link */
+a:link {
+  color: aquamarine;
+}
+
+/* visited link */
+a:visited {
+  color: aquamarine;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
